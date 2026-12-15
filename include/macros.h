@@ -617,13 +617,6 @@ typedef s32 Difficulty2D[AC_DIFFICULTY_LEN][2];
 #define OPTIMIZE_OFAST
 #endif
 
-// Ignore 4-byte alignment in structs.
-#ifdef __GNUC__
-#define PACKED __attribute__((packed))
-#else
-#define PACKED
-#endif
-
 // Align to 4-byte boundary.
 #ifdef __GNUC__
 #define ALIGNED4 __attribute__((aligned(4)))
